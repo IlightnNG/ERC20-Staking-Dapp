@@ -34,7 +34,7 @@
 1. **克隆并安装依赖**
    ```bash
    git clone <你的仓库地址>
-   cd wallet-web3
+   cd erc20-staking-dapp
    cd frontend && npm install && cd ..
    ```
 
@@ -100,7 +100,7 @@
 ## 项目结构
 
 ```
-wallet-web3/
+erc20-staking-dapp/
 ├── contracts/              # Foundry 智能合约
 │   ├── src/
 │   │   ├── StakingToken.sol # ERC20 代币（STK）
@@ -140,9 +140,9 @@ wallet-web3/
 
 1. **在 GitHub / Gitee 上新建仓库**（可选：不勾选「初始化 README」）。
 
-2. **添加远程并推送**（将 `<你的仓库地址>` 换成实际 URL，如 `https://github.com/你的用户名/wallet-web3.git`）：
+2. **添加远程并推送**（将 `<你的仓库地址>` 换成实际 URL，如 `https://github.com/你的用户名/erc20-staking-dapp.git`）：
    ```bash
-   cd /home/zhp/wallet-web3
+   cd erc20-staking-dapp
    git remote add origin <你的仓库地址>
    git push -u origin main
    ```
