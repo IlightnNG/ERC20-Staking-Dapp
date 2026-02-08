@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Environment (never commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Build / cache
+dist/
+out/
+cache/
+*.tsbuildinfo
+
+# Foundry
+contracts/broadcast/*/31337/
+contracts/broadcast/*/11155111/
+contracts/cache/
+contracts/out/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+*.log
+
+# Vite
+frontend/.vite/
