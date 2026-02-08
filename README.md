@@ -7,8 +7,6 @@
 ## 在线体验
 
 - **Sepolia 测试网**：连接 MetaMask 并切换到 Sepolia 后即可使用（部署者账户持有初始 STK，可进行质押/取回/领奖）。
-- 若已将前端部署至 Vercel/Netlify，可在此处填写在线地址，例如：`https://your-app.vercel.app`。
-
 ---
 
 ## 技术栈
@@ -33,13 +31,13 @@
 
 1. **克隆并安装依赖**
    ```bash
-   git clone <你的仓库地址>
+   git clone https://github.com/IlightnNG/ERC20-Staking-Dapp.git
    cd erc20-staking-dapp
    cd frontend && npm install && cd ..
    ```
 
 2. **配置前端环境变量**  
-   复制 `frontend/.env.example` 为 `frontend/.env`，填入已部署的合约地址（若你自行部署，见下方「部署到 Sepolia」）：
+   复制 `frontend/.env.example` 为 `frontend/.env`，填入已部署的合约地址（.env.example默认为已部署到 Sepolia的合约地址）：
    ```env
    VITE_RPC_URL=https://ethereum-sepolia.publicnode.com
    VITE_CHAIN_ID=11155111
@@ -117,38 +115,5 @@ erc20-staking-dapp/
 │   │   ├── hooks/           # useWallet、useStaking
 │   │   └── App.tsx
 │   └── .env.example
-├── docs/
-│   └── PROJECT_DESIGN.md    # 项目设计与面试对标
 └── README.md
 ```
-
----
-
-## 面试可强调
-
-- **合约**：ERC20 与事件、Staking 的 rewardPerToken 模型、OpenZeppelin 安全实践（ReentrancyGuard、SafeERC20、Pausable）、Foundry 测试与脚本化部署。
-- **前端**：MetaMask 连接与链切换（含未添加网络时自动 add chain）、approve → stake 流程、交易状态与错误处理。
-- **业务**：与交易所「充值/提现」链上逻辑的对应（事件、授权、合约调用）。
-
-代码中含中文注释，便于讲解与二次开发。
-
----
-
-## 推送到 Git（GitHub / Gitee）
-
-仓库已初始化并完成首次提交（分支 `main`）。推送到远程步骤：
-
-1. **在 GitHub / Gitee 上新建仓库**（可选：不勾选「初始化 README」）。
-
-2. **添加远程并推送**（将 `<你的仓库地址>` 换成实际 URL，如 `https://github.com/你的用户名/erc20-staking-dapp.git`）：
-   ```bash
-   cd erc20-staking-dapp
-   git remote add origin <你的仓库地址>
-   git push -u origin main
-   ```
-
-3. 若远程默认分支是 `master` 且你本地是 `main`，可先推送并设置上游：
-   ```bash
-   git push -u origin main
-   ```
-   或在 GitHub 仓库设置中将默认分支改为 `main`。
