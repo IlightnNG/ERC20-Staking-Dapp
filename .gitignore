@@ -18,6 +18,9 @@ contracts/broadcast/*/11155111/
 contracts/cache/
 contracts/out/
 
+# 设计文档（仅本地保留，不提交）
+docs/PROJECT_DESIGN.md
+
 # IDE / OS
 .idea/
 .vscode/
