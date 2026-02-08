@@ -131,3 +131,24 @@ wallet-web3/
 - **业务**：与交易所「充值/提现」链上逻辑的对应（事件、授权、合约调用）。
 
 代码中含中文注释，便于讲解与二次开发。
+
+---
+
+## 推送到 Git（GitHub / Gitee）
+
+仓库已初始化并完成首次提交（分支 `main`）。推送到远程步骤：
+
+1. **在 GitHub / Gitee 上新建仓库**（可选：不勾选「初始化 README」）。
+
+2. **添加远程并推送**（将 `<你的仓库地址>` 换成实际 URL，如 `https://github.com/你的用户名/wallet-web3.git`）：
+   ```bash
+   cd /home/zhp/wallet-web3
+   git remote add origin <你的仓库地址>
+   git push -u origin main
+   ```
+
+3. 若远程默认分支是 `master` 且你本地是 `main`，可先推送并设置上游：
+   ```bash
+   git push -u origin main
+   ```
+   或在 GitHub 仓库设置中将默认分支改为 `main`。
